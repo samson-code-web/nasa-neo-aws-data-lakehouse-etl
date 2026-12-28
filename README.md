@@ -3,6 +3,15 @@ Production-Grade AWS Data Lakehouse & ETL Pipeline (NASA NEO API)
 A resilient, event-driven Extract, Transform, Load (ETL) and serverless analytics pipeline engineered to ingest Near-Earth Object (NEO) telemetry from the NASA API, flatten nested JSON payloads with Polars, retrieve credentials dynamically via AWS Secrets Manager, persist Hive-partitioned Parquet files to an Amazon S3 data lake, automatically catalog new partitions via AWS Lambda + AWS Glue + Amazon Athena, and visualize live insights in Metabase.
 Containerized with Docker Compose, orchestrated via Prefect 3, and validated on every push and Pull Request through GitHub Actions CI/CD. AWS IAM OIDC is used only by the main-branch live integration job.
 
+## images
+
+![Metabase dashboard querying NASA data in Athena](assets/metabase-dashboard.png)
+
+![Prefect flow run completed](assets/prefect-flow.png)
+
+![Lambda trigger on s# bucket](assets/lambda-trigger.png)
+
+
 Architecture & Tech Stack
 
 • Language: Python 3.14 (httpx, boto3, polars, pytest, ruff)
