@@ -9,7 +9,7 @@ Containerized with Docker Compose, orchestrated via Prefect 3, and validated on 
 
 ![Prefect flow run completed](assets/prefect-flow.png)
 
-![Lambda trigger on s# bucket](assets/lambda-trigger.png)
+![Lambda trigger on s3 bucket](assets/lambda-trigger.png)
 
 
 Architecture & Tech Stack
